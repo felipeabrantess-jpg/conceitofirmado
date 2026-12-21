@@ -20,7 +20,7 @@ order=list(pages.items()); sel={}
 for idx,(k,sp) in enumerate(order):
     ep=(order[idx+1][1] if idx+1<len(order) else n2+1)-1
     nn=int(k[1:]) if re.fullmatch(r'd\d+',k) else 0
-    mot={'intro':'caminho','concl':'estrela'}.get(k) or motifs.DAYMAP[nn]
+    mot={'intro':'livro','concl':'estrela'}.get(k) or motifs.DAYMAP[nn]
     side='right' if (nn%2==1 or nn==0) else 'left'
     for j,pp in enumerate([sp+1,sp+3]):
         if pp<=ep: sel[pp]=(mot,side,[62,150][j])
