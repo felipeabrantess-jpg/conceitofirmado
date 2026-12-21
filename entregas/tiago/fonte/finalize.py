@@ -23,7 +23,7 @@ for idx,(k,sp) in enumerate(order):
     mot={'intro':'livro','concl':'estrela'}.get(k) or motifs.DAYMAP[nn]
     side='right' if (nn%2==1 or nn==0) else 'left'
     for j,pp in enumerate([sp+1,sp+3]):
-        if pp<=ep: sel[pp]=(mot,side,[62,150][j])
+        if pp<=ep and k!='intro': sel[pp]=(mot,side,[62,150][j])
 foot=['<!doctype html><html><head><meta charset=utf-8><style>@font-face{font-family:Playfair;src:url(file://%sfonts/Playfair-Italic.ttf);font-style:italic}@font-face{font-family:Poppins;src:url(file://%sfonts/Poppins-Medium.ttf)}@page{size:210mm 297mm;margin:0}html,body{margin:0}.a{position:absolute}.p{width:210mm;height:297mm;position:relative;break-after:page;overflow:hidden}.n{position:absolute;bottom:11mm;right:18mm;font-family:Playfair;font-style:italic;font-size:15pt;color:#5a2a0e}.g{position:absolute;bottom:12.5mm;left:0;right:0;text-align:center;font-family:Poppins;font-size:6.6pt;letter-spacing:.55em;color:#a8742a}.l{position:absolute;bottom:14mm;left:18mm;width:8mm;height:.5mm;background:#c9953a}</style></head><body>'%(W,W)]
 for i in range(1,n2+1):
     art=''

@@ -13,5 +13,5 @@ items=[]
 for name,fn in motifs.MOTIFS.items(): items.append(('m_'+name,'<html><body style="margin:0;background:transparent"><div style="width:400px;height:600px">'+fn()+'</div></body></html>',400,600,True))
 for n in list(range(1,32))+[40,41]:
     mot=motifs.DAYMAP[n]
-    items.append(('band_%d'%n,'<html><body style="margin:0;background:#f7f1e1"><div style="position:relative;width:210mm;height:84mm;overflow:hidden">'+hills(n)+f'<img src="file://{W}img/gen/m_{mot}.png" style="position:absolute;right:18mm;top:10mm;height:56mm;width:auto"></div></body></html>',1260,504,False))
+    items.append(('band_%d'%n,'<html><body style="margin:0;background:#f7f1e1"><div style="position:relative;width:210mm;height:84mm;overflow:hidden">'+hills(n)+(f'<img src="file://{W}img/gen/m_{mot}.png" style="position:absolute;right:18mm;top:10mm;height:56mm;width:auto">' if n!=40 else '')+'</div></body></html>',1260,504,False))
 json.dump(items,open(W+'raster_items.json','w'))
