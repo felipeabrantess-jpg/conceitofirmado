@@ -46,7 +46,7 @@ for t,b in days:
     A(f'<a class="tr" href="#d{n}"><span class="tn">{n:02d}</span><span class="tt">{html.escape(m.group(2))}</span><span class="tref">{html.escape(toc_refs.get(n,""))}</span><span class="td"></span><span class="tp">{pg("d"+str(n))}</span></a>')
 A(f'<a class="tr big" href="#concl"><span class="tt">Conclusão</span><span class="td"></span><span class="tp">{pg("concl")}</span></a></section>')
 def opener(num_html,title,band,extra=''):
-    return f'<div class="opener"><div class="band"><img class="bandimg" src="file://{W}img/gen/band_{band}.jpg"><div class="band-top">ENRAIZADOS · EPÍSTOLA DE TIAGO</div>{num_html}</div><div class="otitle"><h1>{html.escape(title)}</h1><div class="rule"></div>{extra}</div></div>'
+    return f'<div class="opener"><div class="band"><img class="bandimg" src="file://{W}img/gen/band_{band}.jpg"><div class="band-top">ENRAIZADOS</div>{num_html}</div><div class="otitle"><h1>{html.escape(title)}</h1><div class="rule"></div>{extra}</div></div>'
 def paras(elist,callout=False):
     seen=False
     for e in elist:
