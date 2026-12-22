@@ -17,7 +17,7 @@ pages={k:p for k,(t,p) in zip(keys,ol)}; json.dump(pages,open(W+'toc_pages.json'
 run('python3','build.py','final'); run('node','render.js',W+'book.html',W+'pass2.pdf')
 ol2,n2=outline(W+'pass2.pdf'); assert {k:p for k,(t,p) in zip(keys,ol2)}==pages,'unstable'
 order=list(pages.items()); sel={}
-ELEM=[('ramo',62,26),('vinha',24,24),('galho',74,28),('vinha2',24,24)]
+ELEM=[('ramo',50,16),('vinha',22,16),('galho',56,16),('vinha2',22,16)]
 for idx,(k,sp) in enumerate(order):
     ep=(order[idx+1][1] if idx+1<len(order) else n2+1)-1
     nn=int(k[1:]) if re.fullmatch(r'd\d+',k) else 0
