@@ -1,0 +1,81 @@
+@font-face{font-family:'Lora';src:url('file://__W__fonts/Lora.ttf');font-weight:400 700;font-style:normal}
+@font-face{font-family:'Lora';src:url('file://__W__fonts/Lora-Italic.ttf');font-weight:400 700;font-style:italic}
+@font-face{font-family:'Poppins';src:url('file://__W__fonts/Poppins-Light.ttf');font-weight:300}
+@font-face{font-family:'Poppins';src:url('file://__W__fonts/Poppins-Regular.ttf');font-weight:400}
+@font-face{font-family:'Poppins';src:url('file://__W__fonts/Poppins-Medium.ttf');font-weight:500}
+@font-face{font-family:'Poppins';src:url('file://__W__fonts/Poppins-SemiBold.ttf');font-weight:600}
+@font-face{font-family:'Playfair';src:url('file://__W__fonts/Playfair.ttf');font-weight:400 900;font-style:normal}
+@font-face{font-family:'Playfair';src:url('file://__W__fonts/Playfair-Italic.ttf');font-weight:400 900;font-style:italic}
+@font-face{font-family:'Vibes';src:url('file://__W__fonts/GreatVibes.ttf')}
+:root{--brown:#5a2a0e;--leather:#5f2f10;--gold:#c9953a;--tan:#a8742a;--cream:#f7f1e1;--ink:#2c2118}
+@page{size:210mm 297mm;margin:0}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:var(--cream)}
+body{margin:0;font-family:'Lora',serif;color:var(--ink);font-size:9.9pt;line-height:15.4pt}
+h1{margin:0;font-weight:400;hyphens:none}
+.fullpage{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page}
+.bgimg{position:absolute;left:0;top:0;width:210mm;height:297mm;display:block}
+.eyebrow{font-family:'Poppins';font-weight:500;font-size:7pt;letter-spacing:.32em;color:var(--tan)}
+.toc{padding:18mm 18mm 24mm;box-decoration-break:clone;-webkit-box-decoration-break:clone;break-after:page}
+.toc .th{font-family:'Playfair';font-size:34pt;line-height:1.1;color:var(--brown);margin-top:3mm}
+.rule{width:22mm;height:1.2mm;background:var(--gold);margin:4mm 0 5mm}
+.tr{display:flex;align-items:baseline;text-decoration:none;color:var(--ink);padding:.5mm 0;font-size:9.6pt;line-height:11pt}
+.tr .tn{width:12mm;flex:0 0 12mm;font-family:'Playfair';font-size:11.5pt;color:var(--tan)}
+.tr .td{flex:1;border-bottom:1px dotted var(--tan);margin:0 2mm;transform:translateY(-1mm);min-width:6mm}
+.tr .tp{font-family:'Poppins';font-weight:500;font-size:8.5pt;color:var(--brown);min-width:8mm;text-align:right}
+.tr .tref{font-family:'Poppins';font-size:6.4pt;color:#8a7350;letter-spacing:.05em;margin-left:2mm;white-space:nowrap}
+.tr.big{font-weight:600}.tr.big .tn{flex:0 0 0;width:0}
+.chap{padding:18mm 18mm 24mm 18mm;box-decoration-break:clone;-webkit-box-decoration-break:clone;break-before:page}
+.opener{margin:-18mm -18mm 0 -18mm}
+.band{height:84mm;position:relative;overflow:hidden}
+.band .bandimg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.band-top{position:absolute;top:13mm;left:18mm;font-family:'Poppins';font-weight:500;font-size:6.8pt;letter-spacing:.32em;color:#6b4318}
+.band-num{position:absolute;left:18mm;bottom:5mm;display:flex;align-items:flex-end;gap:3mm}
+.dl{font-family:'Poppins';font-weight:500;font-size:8pt;letter-spacing:.4em;color:var(--brown);writing-mode:vertical-rl;transform:rotate(180deg);margin-bottom:5mm;color:#6b4318!important}
+.dn{font-family:'Playfair';font-size:74pt;line-height:.9;color:#5a2a0e;letter-spacing:-.02em}
+.band-label{position:absolute;left:18mm;bottom:9mm;font-family:'Poppins';font-weight:500;font-size:8pt;letter-spacing:.4em;color:#6b4318}
+.otitle{padding:0 18mm;margin-top:1mm;margin-bottom:6mm}
+.otitle h1{font-family:'Playfair';font-size:27pt;line-height:1.12;color:var(--brown);max-width:150mm}
+.otitle .rule{margin:4mm 0}
+.leitura{font-family:'Poppins';font-size:7.8pt;color:#6b5438;margin-top:-1mm}
+.leitura span{font-weight:600;letter-spacing:.24em;color:var(--tan);margin-right:2mm;font-size:6.8pt}
+.verse{position:relative;background:var(--leather);color:#f8ecd0;border-radius:3mm;padding:6.5mm 10mm 6mm 18mm;margin:0 0 7mm;break-inside:avoid}
+.vq{position:absolute;left:6mm;top:1mm;font-family:'Playfair';font-size:54pt;color:#e0b24a;line-height:1}
+.vt{font-style:italic;font-size:12pt;line-height:17.5pt}
+.vr{font-family:'Poppins';font-weight:500;font-size:7pt;letter-spacing:.28em;color:#e3c27a;margin-top:3mm}
+.cols{column-count:2;column-gap:9mm;text-align:justify;hyphens:manual;orphans:3;widows:3}
+.cols p{margin:0 0 3.1mm}
+.cols>p.first::first-letter{font-family:'Playfair';font-size:36pt;float:left;line-height:.82;padding:1.2mm 1.6mm 0 0;color:var(--brown)}
+.cols p.sub{font-family:'Playfair';font-size:11.8pt;line-height:15pt;color:var(--brown);margin:4mm 0 1.8mm;text-align:left;break-after:avoid}
+.cols p.sub strong{font-weight:500}
+.cols ul{margin:0 0 3mm 5mm;padding:0}
+.destaque{column-span:all;text-align:center;margin:3.5mm 12mm 6.5mm;padding:5mm 0;border-top:.25mm solid var(--gold);border-bottom:.25mm solid var(--gold);position:relative;break-inside:avoid}
+.destaque .dk{position:absolute;left:50%;top:-2.4mm;transform:translateX(-50%);background:var(--cream);padding:0 3mm;color:var(--gold);font-size:7pt;line-height:4mm}
+.destaque blockquote{margin:0;font-family:'Playfair';font-style:italic;font-size:13.2pt;line-height:19pt;color:var(--brown);text-align:center}
+.destaque blockquote strong{font-weight:400}
+p.callout{column-span:all;text-align:center;margin:3mm 12mm 5.5mm!important;font-family:'Playfair';font-style:italic;font-size:13.2pt;line-height:19pt;color:var(--brown)}
+p.callout strong{font-weight:400}
+.blocks{margin-top:6mm}
+.lab{font-family:'Poppins';font-weight:600;font-size:7pt;letter-spacing:.3em;color:var(--tan);margin-bottom:3mm}
+.ahead{margin-bottom:3mm;break-inside:avoid;break-after:avoid}
+.ahead .at{font-family:'Playfair';font-size:14pt;line-height:1.2;color:var(--brown);margin:0 0 2mm}
+.ativ p{margin:0 0 2.2mm;font-size:9.4pt;line-height:14.2pt;text-align:left}
+.stp{border:.3mm solid var(--gold);border-radius:3mm;background:#fbf6e8;padding:3.4mm 6mm 1.8mm;margin:0 0 3.4mm;break-inside:avoid}
+.stp p{margin:0 0 2.2mm}
+.st{display:flex;gap:3mm;margin:0 0 2mm;break-after:avoid;font-weight:600;font-size:9.6pt;line-height:14pt}
+.st b{flex:0 0 5.4mm;height:5.4mm;border-radius:50%;background:var(--leather);color:#f8ecd0;font:600 6.8pt/5.4mm 'Poppins';text-align:center;margin-top:.7mm}
+.tf{display:flex;gap:2.6mm;align-items:flex-start}
+.cb{flex:0 0 3.6mm;height:3.6mm;border:.35mm solid var(--gold);border-radius:.8mm;margin-top:1.3mm}
+.wl{height:6.2mm;border-bottom:.2mm solid #d6bf8c}
+.bl{display:inline-block;border-bottom:.3mm solid var(--tan);height:3.4mm;vertical-align:baseline;margin:0 .5mm}
+.opt{display:flex;gap:2.6mm;margin:0 0 1.6mm;font-size:9.4pt;line-height:14pt}
+.opt b{flex:0 0 5mm;height:5mm;border-radius:1.2mm;background:#efdfb4;color:var(--brown);font:600 6.8pt/5mm 'Poppins';text-align:center;margin-top:.8mm}
+.gab{margin-top:3mm;padding:2.4mm 4mm;background:#f0e2bd;border-radius:2mm;font-size:8.4pt;line-height:12.6pt;color:#5a4220;break-inside:avoid}
+.oracao{margin-top:6mm;break-inside:avoid}
+.oracao .script{font-family:'Vibes';font-size:31pt;color:var(--tan);text-align:center;line-height:1.1;margin-bottom:2mm;break-after:avoid}
+.obox{background:var(--leather);color:#f8ecd0;border-radius:4mm;padding:6mm 9mm 3mm;break-inside:avoid}
+.obox p{margin:0 0 3mm;font-size:9.6pt;line-height:14.6pt;text-align:justify}
+.medal{display:block;width:16mm;height:24mm;margin:7mm auto 0}
+.t1{font-size:9.6pt;line-height:14.6pt}.t1 .destaque{margin:2.5mm 12mm 5mm;padding:4mm 0}.t1 .destaque blockquote{font-size:12.4pt;line-height:17.5pt}.t1 .wl{height:5.4mm}
+.t2{font-size:9.3pt;line-height:14.1pt}.t2 .cols p{margin-bottom:2.4mm}.t2 .destaque{margin:2mm 12mm 4mm;padding:3.2mm 0}.t2 .destaque blockquote{font-size:11.6pt;line-height:16pt}.t2 .wl{height:4.8mm}.t2 .obox p{font-size:9pt;line-height:13.4pt}
+.t3{font-size:9.1pt;line-height:13.6pt}.t3 .wl{display:none}.t3 .destaque{margin:1.5mm 12mm 3.5mm;padding:2.6mm 0}.t3 .destaque blockquote{font-size:11pt;line-height:15pt}.t3 .ativ p,.t3 .opt{font-size:9pt;line-height:13.4pt}
